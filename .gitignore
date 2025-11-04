@@ -1,3 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.log
+*.sqlite3
+
+# Environments
+.venv/
+venv/
+env/
+.uv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Playwright
+playwright-report/
+playwright/.cache/
+.ms-playwright/
+
+# Local data
+.env
+.env.*
+
+# Builds
+/dist/
+/build/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+node_modules/
+**/*.log
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
